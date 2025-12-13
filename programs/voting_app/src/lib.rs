@@ -12,15 +12,15 @@ pub mod voting_app {
         poll_description: String, // dc vs marvel voting app
     ) -> Result<()> {
         // we need this account/record so we will going setup the initial data
-        // msg!("Greetings from: {:?}", ctx.program_id);
+        msg!("Greetings from: {:?}", ctx.program_id);
 
-        // let poll = &mut ctx.accounts.poll;
+        let poll = &mut ctx.accounts.poll;
 
-        // poll.poll_id = poll_id;
-        // poll.poll_description = poll_description;
+        poll.poll_id = poll_id;
+        poll.poll_description = poll_description;
 
-        // poll.dc_votes = 0;
-        // poll.marvel_votes = 0;
+        poll.dc_votes = 0;
+        poll.marvel_votes = 0;
         Ok(())
     }
 
